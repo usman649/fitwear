@@ -1,10 +1,512 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>WHOOP Store | SuperKnit New Classics</title>
+<!-- Tailwind CSS v3 with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration for WHOOP Design System -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+          colors: {
+            whoop: {
+              black: '#0A0A0A',
+              cardBg: '#F3F4F6',
+              border: '#E5E7EB',
+              muted: '#71717A',
+              subtle: '#8E8E93',
+            }
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="base-styling">
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      color: #0A0A0A;
+      background-color: #FFFFFF;
+    }
+  </style>
 </head>
-<body>
-<h1>hi</h1>
-</body>
-</html>
+<body class="min-h-screen flex flex-col">
+<!-- BEGIN: AnnouncementBar -->
+<aside class="w-full bg-black text-white text-[11px] md:text-xs font-medium py-2.5 px-4 text-center tracking-wide" data-purpose="announcement-bar">
+    Free shipping when you spend $75+ in the WHOOP Shop
+  </aside>
+<!-- END: AnnouncementBar -->
+<!-- BEGIN: MainHeader -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 transition-all" data-purpose="main-header">
+<div class="max-w-[1720px] mx-auto px-6 h-16 flex items-center justify-between">
+<!-- Brand Logo -->
+<a aria-label="WHOOP Home" class="flex items-center gap-2 group focus:outline-none" href="#">
+<svg class="w-8 h-8 text-black transition-transform duration-300 group-hover:scale-105" fill="none" viewbox="0 0 100 100">
+<circle cx="50" cy="50" r="46" stroke="currentColor" stroke-width="8"></circle>
+<!-- Stylized W brandmark inside circle -->
+<path d="M26 36L38 68L50 44L62 68L74 36" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"></path>
+</svg>
+</a>
+<!-- Center Navigation Links -->
+<nav class="hidden lg:flex items-center space-x-8 text-[12px] font-bold tracking-wider text-black" data-purpose="primary-navigation">
+<a class="hover:opacity-60 transition-opacity" href="#bands">BANDS</a>
+<a class="hover:opacity-60 transition-opacity" href="#apparel">APPAREL</a>
+<a class="hover:opacity-60 transition-opacity" href="#accessories">ACCESSORIES</a>
+<a class="hover:opacity-60 transition-opacity" href="#batteries">BATTERIES</a>
+<a class="hover:opacity-60 transition-opacity" href="#sets">SETS</a>
+<a class="hover:opacity-60 transition-opacity" href="#new">NEW</a>
+<a class="hover:opacity-60 transition-opacity" href="#sra">SR_A</a>
+</nav>
+<!-- Right Header Actions -->
+<div class="flex items-center space-x-5" data-purpose="header-utilities">
+<a class="bg-black text-white text-[11px] font-bold tracking-wider px-5 py-2 rounded-full hover:bg-neutral-800 transition-all uppercase" href="#join">
+          Join WHOOP
+        </a>
+<!-- Search Button -->
+<button aria-label="Search" class="p-1 text-black hover:opacity-70 transition-opacity" type="button">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+<!-- Account Profile -->
+<a aria-label="Account" class="p-1 text-black hover:opacity-70 transition-opacity" href="#account">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</a>
+<!-- Cart Bag -->
+<a aria-label="Cart" class="p-1 text-black hover:opacity-70 transition-opacity flex items-center" href="#cart">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span class="text-[11px] font-semibold ml-0.5">(1)</span>
+</a>
+</div>
+</div>
+</header>
+<!-- END: MainHeader -->
+<main class="flex-1 w-full max-w-[1720px] mx-auto px-4 md:px-8 space-y-16 md:space-y-24 pb-20">
+<!-- BEGIN: HeroSection -->
+<section class="relative w-full rounded-2xl overflow-hidden mt-4 shadow-sm min-h-[460px] md:min-h-[580px] lg:min-h-[660px] flex items-center justify-center text-center" data-purpose="hero-banner">
+<!-- Background Image with Overlay -->
+<div class="absolute inset-0 bg-neutral-900">
+<img alt="Person resting with wristband reading a book" class="w-full h-full object-cover object-center opacity-75" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfLYPfAV2hIsOR1CCnUzqulW4juOnjEYOxn5z6rIrsZPIj72FrSG1pr3_ilObpLDjCc4M8aQgDwbOibBI_jPR2N3sSj8oAUYgnN6yWQ4DSTNArPELddlOOguVunQbO7htx5l3jNGHugT4TCiu2TqNaGhoM1YPpZhDHoFU-kOa00QqlHTDcwjjGhpoRLeyboKQBJh1d6aPWvUINPqW6Mo4JV-iTRx_3SYjEhiL82DhWVkn92jxfSFdb0g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/25 to-black/30"></div>
+</div>
+<!-- Hero Callouts -->
+<div class="relative z-10 max-w-3xl mx-auto px-6 py-12 flex flex-col items-center">
+<h1 class="text-white text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight drop-shadow-md">
+          SuperKnit New Classics
+        </h1>
+<p class="text-white/90 text-sm sm:text-base md:text-lg mt-3 font-normal max-w-xl">
+          New SuperKnit colors inspired by earthy tones and familiar textures.
+        </p>
+<!-- CTAs -->
+<div class="flex items-center gap-4 mt-7">
+<a class="bg-white text-black text-xs font-bold px-8 py-3 rounded-full hover:bg-neutral-100 transition-transform active:scale-95 shadow" href="#shop-mg">
+            SHOP MG
+          </a>
+<a class="bg-white text-black text-xs font-bold px-8 py-3 rounded-full hover:bg-neutral-100 transition-transform active:scale-95 shadow" href="#shop-50">
+            SHOP 5.0
+          </a>
+</div>
+</div>
+</section>
+<!-- END: HeroSection -->
+<!-- BEGIN: NewArrivalsSection -->
+<section class="w-full" data-purpose="new-arrivals">
+<!-- Section Header -->
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-neutral-900">New arrivals</h2>
+<button aria-label="Next New Arrivals" class="w-8 h-8 rounded-full bg-black text-white flex items-center justify-center hover:opacity-80 transition-opacity">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24">
+<path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+</div>
+<!-- Product Grid (5 items) -->
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 lg:gap-5">
+<!-- Item 1: 5.0 SuperKnit Coffee -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F4F4F6] rounded-xl overflow-hidden flex items-center justify-center p-4">
+<span class="absolute top-3 left-3 bg-black text-white text-[10px] font-bold uppercase px-2.5 py-0.5 rounded-full tracking-wider">
+              NEW
+            </span>
+<img alt="5.0 SuperKnit Band Coffee" class="w-4/5 h-4/5 object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAC7RXfNflcaOKoiXrMIg4CZdgAMR6Q_Zi51WzEp13lmI7xNG0ewUJhIZQFwHz2L6IE6F9c5F9z4dxw5rbmZAG706LelmlgwWKdiM7cHYpybdcaHrIMRS8VFeGt35TqmNzgFkcHZy45RIc9J_qN6kt3WvytwCtFuEw0eYlwu7n05NQLB02NOk_xIz_ejc6DDsxnPoRyxXbkrHKhB24qC2PORVJvyu2siHI9mXEPBd9E8OywblTUf_wZpQ"/>
+</div>
+<div class="mt-3 flex items-start justify-between text-xs sm:text-sm font-bold text-neutral-900">
+<h3>5.0 SuperKnit Band</h3>
+<span>$49</span>
+</div>
+<p class="text-xs text-neutral-500 font-medium">Coffee</p>
+</div>
+<!-- Item 2: MG SuperKnit Slate -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F4F4F6] rounded-xl overflow-hidden flex items-center justify-center p-4">
+<span class="absolute top-3 left-3 bg-black text-white text-[10px] font-bold uppercase px-2.5 py-0.5 rounded-full tracking-wider">
+              NEW
+            </span>
+<img alt="MG SuperKnit Band Slate" class="w-4/5 h-4/5 object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2Cmc5pUn5pgDHaZ3vFaK-Y3r1JuHXdsLe5dBO5AMluQ6z7zdpEnW0VWQgQTMBMeWK4HlzbNN4WBfT2Xu6Bd1prwc-EWdIfLMHK0qP_WIQvWzJjoCN5-8LQZQuCHE0DSwddUB6gE3J9lIw1qlkMSW25ffZ-wtg1P5JkOdyq3053PaBy5Y2FWgoVpoOTmKA-KakPKjDid8WR7TgpmAtKuxaeGghK8uxgUYiGZt7Oaz8jqmy6eZpJa1Ukg"/>
+</div>
+<div class="mt-3 flex items-start justify-between text-xs sm:text-sm font-bold text-neutral-900">
+<h3>MG SuperKnit Band</h3>
+<span>$49</span>
+</div>
+<p class="text-xs text-neutral-500 font-medium">Slate</p>
+</div>
+<!-- Item 3: 5.0 SuperKnit Maple -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F4F4F6] rounded-xl overflow-hidden flex items-center justify-center p-4">
+<span class="absolute top-3 left-3 bg-black text-white text-[10px] font-bold uppercase px-2.5 py-0.5 rounded-full tracking-wider">
+              NEW
+            </span>
+<img alt="5.0 SuperKnit Band Maple" class="w-4/5 h-4/5 object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnXuP6oXZHeYVNh6R42TM9hj3KA8b9sFwP5d6ubwLfzrMqjCcJLTj-vAI13ZSlAvJeJYCwc5I-tQUwCxLmwaNzE1EPuEej6PQOdYXqU7gDhZo6e-d9V891MvGLcDwFQtfLlL6dCJ57_CdozWhW2IHPL6MXNyWxK4PWsKcZCf9PYKwzUSYRwG38UsRAQ00utW9H8TIQdWBG24pg22Wl7IZ9ps4OHYyDLLZVnTPk5ThozTDgrrmuwBTghQ"/>
+</div>
+<div class="mt-3 flex items-start justify-between text-xs sm:text-sm font-bold text-neutral-900">
+<h3>5.0 SuperKnit Band</h3>
+<span>$49</span>
+</div>
+<p class="text-xs text-neutral-500 font-medium">Maple</p>
+</div>
+<!-- Item 4: Meridian Band MG Alloy -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F4F4F6] rounded-xl overflow-hidden flex items-center justify-center p-4">
+<img alt="Meridian Band MG Alloy" class="w-4/5 h-4/5 object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWbJ30KGXz7J0Wr5ZhtqgOyDOHW89QytpJsWOONne0UmeY0hR20d7HyA6UeqZWdJHgVbq4JFyXpBLN45EZZGskAyJ75HWap8KRmlhPCaD7KTErutS9MRwnSpBqRFLX5V0LbmzdigTDlKhUlTVqbqOcjmlqt_CH42JuJFlygTNgsST-Lh3dZKDt6q7MDQjVidbCpyT-AtW9rMuQ-yzO6aBZWYExyswgXimwOhZQT8wF_lQtd8ubOAczVA"/>
+</div>
+<div class="mt-3 flex items-start justify-between text-xs sm:text-sm font-bold text-neutral-900">
+<h3>Meridian Band</h3>
+<span>$149</span>
+</div>
+<p class="text-xs text-neutral-500 font-medium">MG Alloy</p>
+</div>
+<!-- Item 5: Meridian Band 5.0 Gold (Out of stock) -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F4F4F6] rounded-xl overflow-hidden flex items-center justify-center p-4">
+<span class="absolute top-3 left-3 bg-[#E2E2E6] text-neutral-800 text-[10px] font-bold uppercase px-2 py-0.5 rounded tracking-wide">
+              OUT OF STOCK
+            </span>
+<img alt="Meridian Band 5.0 Gold" class="w-4/5 h-4/5 object-contain opacity-85 mix-blend-multiply transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1NZY3QBuRLXT77cqKlmAeewSaGJXS9PiBp18X9rgBW_Jh-ucBPSTUl9ixpRbrOp1I8xS5Uf6DW5HttGmyEv-U0B0P5kUi7J1Sqf4RuupKoFIaVVm1aP1LE2vpke4QiUeuldfAPoTE9lPMsaYjfIWHhFHIH_gGxxw295i_5j-3Qz6_tauXjFkJ9rKyt2nsKWwzr9lE_Azz2Uog8R0jjKeBfwA2GD_AXDVidQmrekIKi50NSO24xaKb5g"/>
+</div>
+<div class="mt-3 flex items-start justify-between text-xs sm:text-sm font-bold text-neutral-900">
+<h3>Meridian Band</h3>
+<span>$149</span>
+</div>
+<p class="text-xs text-neutral-500 font-medium">5.0 Gold</p>
+</div>
+</div>
+</section>
+<!-- END: NewArrivalsSection -->
+<!-- BEGIN: ShopByBandSection -->
+<section class="w-full" data-purpose="shop-by-band">
+<h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-neutral-900 mb-6">Shop by band</h2>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 lg:gap-5">
+<!-- Band 1: SuperKnit -->
+<a class="group relative aspect-square rounded-2xl overflow-hidden bg-neutral-100 flex flex-col justify-end p-4" href="#superknit">
+<img alt="SuperKnit Band lifestyle" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUj2JWRbON1vO9QTTfYe2Dqxlt-yQ-GsU2eMRhlMGnaHgJUEwKiLdIsZZJswO4lQikF9OjQQBFzUL1X81PXllQcwOIN2XAxqDqS33uTKzDDqE__09ADdfe_cEjdABHfMS8-MbPESSTmgbWVau9n6NW0YF97kYm0W0R0XtLsj5UDS_RI4zLswhOfSwnVC-1B_uRVnk-fL9hVjUlKZLafZBkIRnb7qEaIdHiL8jOBNRfIrUHaUC5Orq7hA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 bg-black text-white text-[9px] font-bold uppercase px-2 py-0.5 rounded-full">
+            NEW
+          </span>
+<span class="relative z-10 text-white font-bold text-sm sm:text-base">SuperKnit</span>
+</a>
+<!-- Band 2: Meridian -->
+<a class="group relative aspect-square rounded-2xl overflow-hidden bg-neutral-100 flex flex-col justify-end p-4" href="#meridian">
+<img alt="Meridian Band lifestyle" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDexNpqfp9LH602eFbjEknK__19wQ3yiPtlavaa9SjN0FOlgZblTAMYl3imToTxNBghmNQ2oxtHf8HMHezgr-5KEnOLAHx5JVR8rpjAH7uXp_WA2vZ_8sH1WrOP-J7hg4Ae-sya38CLReXDgkrsUUnBPDW_hyDPoaJZEeWbbldfFZ_zhbDjf8D4awDZkHl3_j51RKTPG4f9HWBq8on82cto0Uo4NbmvSxmRNkHW_47stgc_zEgbBn6b0w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 bg-black text-white text-[9px] font-bold uppercase px-2 py-0.5 rounded-full">
+            NEW
+          </span>
+<span class="relative z-10 text-white font-bold text-sm sm:text-base">Meridian</span>
+</a>
+<!-- Band 3: Navigator -->
+<a class="group relative aspect-square rounded-2xl overflow-hidden bg-neutral-100 flex flex-col justify-end p-4" href="#navigator">
+<img alt="Navigator Band lifestyle outdoor" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFDY6XFPCBm3EYUDVeR49e_mp-oto8OAFoPx8wo_jQtax4gbUt5WQiiYG3zUO_m7Sp6NnCtjVgXNFaHKjN4zwnLwXz5cs7g0mMvhtCW-stXzzxs1a5d8FaEyM1QXHlo-97bNBe-Tx5-eFEDoIU7G8eezaiI6JUz3oiaZoE-dNoGzVkFEJXvZohylaIajebEwZr857CGS7J7Wa39dYUDOlDkv1qHq6bFHzfTIJgJdY4gyYurT9FqdGQhA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+<span class="relative z-10 text-white font-bold text-sm sm:text-base">Navigator</span>
+</a>
+<!-- Band 4: LeatherLuxe -->
+<a class="group relative aspect-square rounded-2xl overflow-hidden bg-neutral-100 flex flex-col justify-end p-4" href="#leatherluxe">
+<img alt="LeatherLuxe Band lifestyle premium" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmLDzPa_4pzLd9_mkGSrc1qSWfzCwW0PpHK0z-uap1VYBLZikD0H6buGZQFy1phjSoe3IhCTGcjtE-wuC0ywx05merDES57wR7r3E9O64NTtMN2DPwKMDKCu27eCxyyxNH6VKt67qEm5JOk09MQLtmdFO6KESx7OEOvhJSiNZ4BvGMzCZT4XL1U6WnHAYJncyC4Um2IGGrHMC3GkPt0w-F6LjXTSJgsG7ruJ2gSj-pJHa0cRSO5AO6tw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+<span class="relative z-10 text-white font-bold text-sm sm:text-base">LeatherLuxe</span>
+</a>
+<!-- Band 5: SportFlex -->
+<a class="group relative aspect-square rounded-2xl overflow-hidden bg-neutral-100 flex flex-col justify-end p-4" href="#sportflex">
+<img alt="SportFlex Band lifestyle active" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD92eTyOakvi6taPRY4PKdtLbirMcFjtAtMe0kMEwPg2qT22qVv1WDLR7G2WcQN59mXcsMGzRa5GAfFUpSO3pI5Wct0C6TDl0LV5gWweLZ-5iHlK7jwkPuXHPAedKuG-GGYFbAjBiMXC1tr6HceKqvR9Ez1SvjlFvCB-xpKzln49Uq-LEL0_9wyhx6tKADUq_xsQyJu7oF8uMAHctgHDf2jVm5OQ6zkovAZ7r_pUi2DaMWLwUs6E4RTWA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+<span class="relative z-10 text-white font-bold text-sm sm:text-base">SportFlex</span>
+</a>
+</div>
+</section>
+<!-- END: ShopByBandSection -->
+<!-- BEGIN: BestSellersSection -->
+<section class="w-full" data-purpose="best-sellers">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-neutral-900">Best sellers</h2>
+<button aria-label="Next Best Sellers" class="w-8 h-8 rounded-full bg-black text-white flex items-center justify-center hover:opacity-80 transition-opacity">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24">
+<path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 lg:gap-5">
+<!-- Best Seller 1 -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F4F4F6] rounded-xl overflow-hidden flex items-center justify-center p-4">
+<img alt="WHOOP Your Way 5.0" class="w-4/5 h-4/5 object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk_sxrbiyH6EMdM3TnoQ1dLDF7l7K6ogX6p6gkS-6OD1CpwqCL0tYI4-Alfud9XDHlRTCrN_c5kW89bEcFPx1q7VePSndCuONKNjmfS17paGx448p1yl1cWhdoieR20rCUnl0b8u2Wv6T99Z0KMPYeRn-IWvGPpsw7ydGpF898IlVeJHF2EZL7_EYazgJHSFgOXAWKAoz1gEfMbtn7HXwVc6cl7xIqyuZusXBDkajYUeuJA1zL1u5Hbw"/>
+</div>
+<div class="mt-3 flex items-start justify-between text-xs sm:text-sm font-bold text-neutral-900">
+<h3>WHOOP Your Way 5.0</h3>
+<span>$49+</span>
+</div>
+</div>
+<!-- Best Seller 2 -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F4F4F6] rounded-xl overflow-hidden flex items-center justify-center p-4">
+<img alt="5.0 SportFlex Band" class="w-4/5 h-4/5 object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA7AxDclMMI6nmtZrDWB8bYP07Bxjf8va-Pjwv3q7W-zN04rPzCVPW4_wZP2e5BPKIpc7GL7a0-9UfGM8LSnNYCu-5UejbhFoaEVcYQso-HOEsWiMT311hZhMTanKu8xd_pH-2fEqDGnn_-B4Cr_r1wfrXybAD0Tn0G5p9EtXpt_BHEXL5pLfnI0Qq105u9e20maTs0vO4c8WEHm96Kjuqtd6E6_C8z2I7sJgoQgaMbOSnmhPBAy6ukg"/>
+</div>
+<div class="mt-3 flex items-start justify-between text-xs sm:text-sm font-bold text-neutral-900">
+<h3>5.0 SportFlex Band</h3>
+<span>$59</span>
+</div>
+<p class="text-xs text-neutral-500 font-medium">Gravity</p>
+</div>
+<!-- Best Seller 3 -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F4F4F6] rounded-xl overflow-hidden flex items-center justify-center p-4">
+<img alt="5.0 Navigator Band" class="w-4/5 h-4/5 object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlyUX5qifpcC5-vcpIUpQ7tgJM3iDqBBi1Jxr4IuVybp17feF26yR6OdETl64dUrV_6xUlR0D8cME5htbFtt6e2RiQ1opA6C_2fUpbL5Gi27XDXC0XyHyI3NlSCw9fQteNHkpYHC0q5ClSQtBsAaxPnkcrwuw8oINZMyrCSazH3YgdcRwUS67UWHwsPvh0oFfyvKyqzt9Rnl0ackom1xK7QPel0Q4Q-ViqhatNEF3-bCxLQVxMkNobSQ"/>
+</div>
+<div class="mt-3 flex items-start justify-between text-xs sm:text-sm font-bold text-neutral-900">
+<h3>5.0 Navigator Band</h3>
+<span>$79</span>
+</div>
+<p class="text-xs text-neutral-500 font-medium">Evergreen</p>
+<!-- Swatches -->
+<div class="flex items-center gap-1.5 mt-1.5">
+<span class="w-3.5 h-3.5 rounded-full bg-[#526E48] ring-1 ring-offset-1 ring-neutral-400"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-[#1C1C1E]"></span>
+</div>
+</div>
+<!-- Best Seller 4 -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F4F4F6] rounded-xl overflow-hidden flex items-center justify-center p-4">
+<img alt="5.0/MG CoreKnit Bicep Band" class="w-4/5 h-4/5 object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARYGUEPQi8gszMKbE2KlKflhCzi46KR02gbTVE5Ac1TTL5gNMXAJa8UudsEfZO5BQG2NcpmofgTyo_rUTaRpfe-XinfGv8Q8JRpEu24XYDQ1Z5bBYIV0vuJTQJju8aCAckJo6sbIFKt4-ec1mj4WTYSO3dQbSu0J75GjIAWuCrltPSjmPgSVLgq3GGPwMsGrV6gBdER5_xlsMhr_LAgmZ1yKMEOdwq5OPS0TL9NAtMuoq6MJbKRd_lFA"/>
+</div>
+<div class="mt-3 flex items-start justify-between text-xs sm:text-sm font-bold text-neutral-900">
+<h3>5.0/MG CoreKnit Bicep Band</h3>
+<span>$49</span>
+</div>
+<p class="text-xs text-neutral-500 font-medium">Jet Black</p>
+</div>
+<!-- Best Seller 5 -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F4F4F6] rounded-xl overflow-hidden flex items-center justify-center p-4">
+<img alt="5.0 LeatherLuxe Straight Band" class="w-4/5 h-4/5 object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZsT5neE2q6EUym5_P7Rl6oq1f_UmSJ37tdlH1WJJxZrXaOlpPhuaVTqZD06ndQOvh0L0isWzVhLM_WpmqOCS2i5UPE7weh7_WZem_Cdf7cpEHcl2E3zC4xSxnPunRVFQSzr28f5tbPxYYPKrfKsnJszfR99ivIfkhPRPL48xegKfxzM-fg1--FN-KzLc5h64QCJgIHkzPDUXHdVFM4PbOr41TjEcm5aG4S2A2VjonRXi3VGFj5poWAQ"/>
+</div>
+<div class="mt-3 flex items-start justify-between text-xs sm:text-sm font-bold text-neutral-900">
+<h3>5.0 LeatherLuxe Straight Band</h3>
+<span>$129</span>
+</div>
+<p class="text-xs text-neutral-500 font-medium leading-tight">Chestnut/Cream With Titanium</p>
+</div>
+</div>
+</section>
+<!-- END: BestSellersSection -->
+<!-- BEGIN: ShopByCategorySection -->
+<section class="w-full" data-purpose="shop-by-category">
+<h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-neutral-900 mb-6">Shop by category</h2>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 lg:gap-5">
+<!-- Category 1 -->
+<a class="group relative aspect-[4/5] rounded-2xl overflow-hidden bg-neutral-100 flex flex-col justify-end p-4" href="#cat-50-bands">
+<img alt="5.0 Bands category" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB50jSc1kYlYXvfunO3Mk8JhqmpqYtxmllM5XFzQCb8MxjHTnmvNfVzhpenleWVWLGbQBdLSYixUdlwVDB0cW4o4bcyaOwMXAheTNG4xnZhbR1ScgHLAuh0Rasxe8mNgB_sJjjBkYrQcmiekWX1PLxNnBc0JdHPQkDL_MM94AMmAAJCedzCiaKuTPZmS7vrG74dehvbgiSBH9eQWgm34xgncteoK_pBB7DsBkGn12cbtvadxdX5GYEshg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<span class="relative z-10 text-white font-bold text-sm sm:text-base">5.0 Bands</span>
+</a>
+<!-- Category 2 -->
+<a class="group relative aspect-[4/5] rounded-2xl overflow-hidden bg-neutral-100 flex flex-col justify-end p-4" href="#cat-mg-bands">
+<img alt="MG Bands category" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbqD5SsYSYRAzCkKdW2qV6MP3scMIabYvNU4wqAM4jGFlhJK0if4fxBbixYG3IkwHD9B6MdMDmLmT2Bd6zBcffUg3GHX_9I-AFKbBhB6nG-29dx9YWorAKvntARLSRZAMIOgjgxYvyFkW47NL6984AB9eZ-DLAyD-iIcTQcQEZ5XlU0GwmE--oWnx8CDsXJ1s6Ez5lwi9HPwSQoJNpyXhJrbdBv3a00IpKCx1kW8Oi0eSqOP6Agc-VVg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<span class="relative z-10 text-white font-bold text-sm sm:text-base">MG Bands</span>
+</a>
+<!-- Category 3 -->
+<a class="group relative aspect-[4/5] rounded-2xl overflow-hidden bg-neutral-100 flex flex-col justify-end p-4" href="#cat-apparel">
+<img alt="5.0/MG Apparel category" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuuZWNtHYDkOQ-gIAov2u0ARl1XJH0z867PCw7johQunUInEViv8Fu8wX4nNc_f4AJvNnqz9iDi7JF_a5VaA-_Wm3KKaiJgy1gkl344JSF-7bkwf7fBZmAy2AAtXFJczbJr9RX8LPlt1y9uz3IOJZ4GyaXTeQ0tsPMBY8zXQjch6rI1ZV44q-Suk1BEp0Igr_oIdtQNojSQqttSzcFSMNzmQPema_GE0fpSyOX-ITPpR4FmSm7wfAbIg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<span class="relative z-10 text-white font-bold text-sm sm:text-base">5.0/MG Apparel</span>
+</a>
+<!-- Category 4 -->
+<a class="group relative aspect-[4/5] rounded-2xl overflow-hidden bg-neutral-100 flex flex-col justify-end p-4" href="#cat-sets">
+<img alt="Sets category" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGNseZMdK99xB1hjHKiQkkDi8hNg1elvDO9Dk2NFQk4whxtczqx4PDjstpf3nJuXfmbcZO8QE7g8CL1Xm9Fz48pAekBmbP7F_ILmvp_OjkMfR2ug4m5y_BhkHHXQb82RpPj3GG6Q2_rsVvAhfyA9h37Cj_ewNyJwRhxhVh6kqEuP6kFiZ9vgh6Ux1X3Wk7zF0XIKf62BKFk9nGDhN-2v56-EFnB3P0uiWIW6mKawSvAoXcvN1Lul2UsA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<span class="relative z-10 text-white font-bold text-sm sm:text-base">Sets</span>
+</a>
+<!-- Category 5 -->
+<a class="group relative aspect-[4/5] rounded-2xl overflow-hidden bg-neutral-100 flex flex-col justify-end p-4" href="#cat-accessories">
+<img alt="Accessories category" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAId99GdgELEpXRA6AdDKKjWqVhopSHVs0yBIHfnxWD4iDyQMDtITTcCEAHYwe5VGceYtM-8bqm3bNQXDSv3KdjrR_3f_t3jZiVfV1UojJPYfPCjayYupdgMZkexPnWSBwPGHVxg9VdKpl5t3v0pyyPjxcVux2n4sWMe_YZqllvU1mXqMNRjMAJSLkyJwdhDyQO2O30DLYaCbPZP3FnB8yOlAXzLC2XmWTrq4-pc-1Bb9YAVfHZLbY4tA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<span class="relative z-10 text-white font-bold text-sm sm:text-base">Accessories</span>
+</a>
+</div>
+</section>
+<!-- END: ShopByCategorySection -->
+<!-- BEGIN: ShopByDeviceSection -->
+<section class="w-full" data-purpose="shop-by-device">
+<h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-neutral-900 mb-6">Shop by device</h2>
+<!-- 2x2 Device Quad Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6">
+<!-- Card 1: MG Bands -->
+<div class="relative rounded-2xl overflow-hidden min-h-[340px] md:min-h-[420px] flex flex-col justify-end p-6 md:p-8 bg-neutral-900 shadow">
+<img alt="Person at laptop wearing MG band" class="absolute inset-0 w-full h-full object-cover object-center opacity-85" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAHycz1hKKnr3G1_VCsxyZJvh5S-0oYx78URGenLOjzkij4YhMjTvgnM7DTsgU7acowH40dYTo5zrJM7xNWkgOIjvKGq_1JTwSXGss1J3HwXtjPW-ObwSACg4EHYP-BReM3jj3o3goLKaQ1BBzMcVRNUPvSCwjWO5p7SkcYi_glurVyJ1Vc3AMaXhJqNpI_LD_5LJ1KjkXdjiPBts3oonHSig9yvDhgM45ucqnB258Rr9T6MJlW2LQ5A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="relative z-10">
+<h3 class="text-white text-xl md:text-2xl font-bold mb-3">MG Bands</h3>
+<a class="inline-block bg-white text-black text-xs font-bold px-6 py-2.5 rounded-full hover:bg-neutral-100 transition-colors uppercase" href="#shop-mg-device">
+              SHOP MG
+            </a>
+</div>
+</div>
+<!-- Card 2: 5.0 Bands -->
+<div class="relative rounded-2xl overflow-hidden min-h-[340px] md:min-h-[420px] flex flex-col justify-end p-6 md:p-8 bg-neutral-900 shadow">
+<img alt="Close up wrist wearing 5.0 band" class="absolute inset-0 w-full h-full object-cover object-center opacity-85" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo8XZvxXWpA4TLB4HGqjU_aULq7EgsWxxhZF8PG1v58e60rtn4YaOYEoRiblymPGjBVmQGTU5MtHjQV6RuypBklm8dMgKdpOGHkOeWj1OCdnp_le2vqmwiRoBXLOx3eGn9fnG-4hlcOYp-KBRg-rTHdBl-2ZpIXf7_aexYlOxaf0TuQ5lfVBFe1IfB5cXx46xYfM0nC91B0Tc7AO4QR1od7nxBIeAHDLOWq2govI14TYaz0BlIfgfEwQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="relative z-10">
+<h3 class="text-white text-xl md:text-2xl font-bold mb-3">5.0 Bands</h3>
+<a class="inline-block bg-white text-black text-xs font-bold px-6 py-2.5 rounded-full hover:bg-neutral-100 transition-colors uppercase" href="#shop-50-device">
+              SHOP 5.0
+            </a>
+</div>
+</div>
+<!-- Card 3: 4.0 Bands -->
+<div class="relative rounded-2xl overflow-hidden min-h-[340px] md:min-h-[420px] flex flex-col justify-end p-6 md:p-8 bg-neutral-900 shadow">
+<img alt="Wrist with WHOOP 4.0 band resting on book" class="absolute inset-0 w-full h-full object-cover object-center opacity-85" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDM4GqCcF5OoZogUEm7rgIZtuP8NB2zj2mMkPZtGkyGl37NDRvHmpU4nbYCJmPaEZz-ITUDCOM3up3BGikc4CjK4-ikLbYDd0IytemOg3Z3Rha-fOW9_JNl2XBSFzyHoBJnRvQiXj7GQKuK5kCS6TbE0cwMwUGwHVLk-HSaQWmy-JWJyXbtXOv_zDn1XWf32VGixd-bYrgc4mt14m12d8PhFgl8YXBgSsgnf7BsBj-7dG8jBNJl5YlXAw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="relative z-10">
+<h3 class="text-white text-xl md:text-2xl font-bold mb-3">4.0 Bands</h3>
+<a class="inline-block bg-white text-black text-xs font-bold px-6 py-2.5 rounded-full hover:bg-neutral-100 transition-colors uppercase" href="#shop-40-device">
+              SHOP 4.0
+            </a>
+</div>
+</div>
+<!-- Card 4: Help/Sign In Card -->
+<div class="relative rounded-2xl overflow-hidden min-h-[340px] md:min-h-[420px] flex flex-col items-center justify-center p-8 bg-black text-center shadow">
+<h3 class="text-white text-xl sm:text-2xl font-bold tracking-tight mb-2">
+            Not sure what band you need?
+          </h3>
+<p class="text-neutral-400 text-xs sm:text-sm max-w-sm mb-6">
+            Sign in to confirm your device functionality.
+          </p>
+<a class="bg-white text-black text-xs font-bold px-8 py-2.5 rounded-full hover:bg-neutral-100 transition-colors uppercase" href="#signin">
+            SIGN IN
+          </a>
+</div>
+</div>
+</section>
+<!-- END: ShopByDeviceSection -->
+<!-- BEGIN: BundleAndSaveSection -->
+<section class="w-full" data-purpose="bundle-and-save">
+<div class="relative w-full rounded-2xl bg-[#080808] overflow-hidden p-8 sm:p-12 lg:p-16 flex flex-col lg:flex-row items-center justify-between gap-10">
+<!-- Left Text Content -->
+<div class="w-full lg:w-1/2 flex flex-col items-start z-10">
+<h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
+            Bundle and save
+          </h2>
+<p class="text-neutral-400 text-sm sm:text-base mt-3 max-w-md">
+            Level up your WHOOP with Sets and 15%.
+          </p>
+<!-- Buttons -->
+<div class="flex flex-wrap items-center gap-3 mt-8">
+<a class="bg-white text-black text-xs font-bold px-7 py-3 rounded-full hover:bg-neutral-100 transition-transform active:scale-95 uppercase tracking-wide" href="#shop-50-sets">
+              SHOP 5.0 SETS
+            </a>
+<a class="bg-white text-black text-xs font-bold px-7 py-3 rounded-full hover:bg-neutral-100 transition-transform active:scale-95 uppercase tracking-wide" href="#shop-mg-sets">
+              SHOP MG SETS
+            </a>
+</div>
+</div>
+<!-- Right Visual Presentation -->
+<div class="w-full lg:w-1/2 flex items-center justify-center relative">
+<!-- Graphic representation of dual bundled knit bands -->
+<div class="relative w-full max-w-lg aspect-[16/10] flex items-center justify-center">
+<img alt="WHOOP Knit Bands Bundle and Clasp Display" class="w-full h-full object-contain filter contrast-125 drop-shadow-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2_S1gcEQVkSYTZFXFLhEB304ko4ZAIHcAdpIEISnX5IdSeqxHaisgaQa1Lcj6FGKyqdrXr6G-A83l5F0jbPqs4uyuFIwul5QecblmJeYJlnYjHnw5aX5hZd1SHhjR-vKrspsxeTprEx9sBItJKOpCtI3bl-_Kt7siEz7bZ6uLmFyP88zwT-BVZ5oDyeJcqkl2gFEy67kwomxWVbU4H4Nd8oekAhtOKHQAw_9JXpewnPlJGavSNSR8iA"/>
+</div>
+</div>
+</div>
+</section>
+<!-- END: BundleAndSaveSection -->
+</main>
+<!-- BEGIN: MainFooter -->
+<footer class="w-full bg-black text-white pt-16 pb-12 border-t border-neutral-900 mt-auto" data-purpose="main-footer">
+<div class="max-w-[1720px] mx-auto px-6 md:px-10">
+<!-- Top Grid Section -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-16">
+<!-- Company Column -->
+<div class="md:col-span-2">
+<h4 class="text-neutral-400 text-xs font-semibold tracking-wider uppercase mb-4">Company</h4>
+<ul class="space-y-2.5 text-xs text-neutral-300">
+<li><a class="hover:text-white transition-colors" href="#">Our Mission</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Contact</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Refund Policy</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<!-- Join Us Column -->
+<div class="md:col-span-2">
+<h4 class="text-neutral-400 text-xs font-semibold tracking-wider uppercase mb-4">Join Us</h4>
+<ul class="space-y-2.5 text-xs text-neutral-300">
+<li><a class="hover:text-white transition-colors" href="#">Join Us</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Sign In</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Order Status</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Support</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Refer a Friend</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Check Balance</a></li>
+</ul>
+</div>
+<!-- Right Side Brand Statement & Join Button -->
+<div class="md:col-span-8 flex flex-col md:items-end justify-between space-y-6">
+<div class="flex flex-col md:items-end w-full">
+<div class="flex items-center justify-between md:justify-end gap-6 w-full mb-6">
+<!-- WHOOP Wordmark -->
+<span class="text-2xl font-black tracking-widest text-white">WHOOP'</span>
+<!-- Join WHOOP CTA -->
+<a class="bg-white text-black text-xs font-bold px-6 py-2.5 rounded-full hover:bg-neutral-200 transition-colors uppercase" href="#join-footer">
+                JOIN WHOOP
+              </a>
+</div>
+<!-- Brand Mission Statement -->
+<p class="text-xs text-neutral-400 max-w-lg md:text-right leading-relaxed">
+              Our mission at WHOOP is to unlock human performance and healthspan. When you choose to partner with us, we'll do everything we can to help you find your inner potential.
+            </p>
+</div>
+</div>
+</div>
+<!-- Bottom Bar: Copyright and Country Selector -->
+<div class="pt-8 border-t border-neutral-800/80 flex flex-col sm:flex-row items-center justify-between text-xs text-neutral-500 gap-4">
+<span>© 2026 WHOOP</span>
+<!-- Region/Country Selector -->
+<div class="flex items-center gap-2 cursor-pointer hover:text-white transition-colors">
+<!-- US Flag SVG -->
+<svg class="w-4 h-3 rounded-xs shadow-xs" viewbox="0 0 640 480">
+<g fill-rule="evenodd">
+<path d="M0 0h640v480H0z" fill="#bd3d44"></path>
+<path d="M0 55.4h640M0 129.2h640M0 203.1h640M0 276.9h640M0 350.8h640M0 424.6h640" stroke="#fff" stroke-width="37"></path>
+<path d="M0 0h256v258.5H0z" fill="#192f5d"></path>
+</g>
+</svg>
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M19.5 8.25l-7.5 7.5-7.5-7.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+</div>
+</div>
+</footer>
+<!-- END: MainFooter -->
+</body></html>
